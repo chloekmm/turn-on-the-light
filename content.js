@@ -3,7 +3,7 @@
 
 const CONTENT = {
   // Her name or nickname. Leave "" to skip it.
-  name: "",
+  name: "Sophie",
 
   // Put pictures in the photos folder, then match the file names here.
   // Delete any lines you don't need. Four to six photos look best.
