@@ -18,8 +18,8 @@ const CONTENT = {
   // The notes that open when she taps each thing in the room.
   jokes: {
     lamp: {
-      title: "A lamp",
-      note: "You light up my life.\nLiterally. You just did it.",
+      title: "You are the lamp!",
+      note: "#fopontop",
     },
     pineapple: {
       title: "Pineapple",

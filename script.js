@@ -31,6 +31,7 @@ function openCard(title, note, src) {
   $("cardTitle").textContent = title;
   $("cardTitle").hidden = !title;
   $("cardNote").textContent = note;
+  $("cardNote").hidden = !note;
   $("cardImg").hidden = !src;
   if (src) $("cardImg").src = src; else $("cardImg").removeAttribute("src");
   card.setAttribute("aria-label", title || "Photo");
