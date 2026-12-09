@@ -81,6 +81,7 @@ lamp.onclick = () => {
 document.querySelectorAll("[data-joke]").forEach((el) => {
   el.onclick = () => {
     const joke = CONTENT.jokes[el.dataset.joke];
+    if (el.dataset.joke === "records") el.classList.add("playing");
     openCard(joke.title, joke.note);
     find(el.dataset.joke);
   };

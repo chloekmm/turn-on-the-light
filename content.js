@@ -37,9 +37,9 @@ const CONTENT = {
       title: "In-N-Out",
       note: "The correct answer to “where should we eat?”",
     },
-    beaver: {
-      title: "Buc-ee’s",
-      note: "Technically, a gas station.",
+    records: {
+      title: "Now playing",
+      note: "Wave to Earth, then Laufey.\nNo skips.",
     },
   },
 
