@@ -1,6 +1,6 @@
 # Turn on the light
 
-A one-page gift. She pulls the lamp cord, the room lights up, and everything in it opens a photo or an inside joke. Find all six jokes and the seventh thing, a letter, drops in.
+A one-page gift. She pulls up the camping lamp, the room lights up, and everything in it opens a photo or an inside joke. Find all six jokes and the seventh thing, a letter, drops in.
 
 ## Make it yours
 

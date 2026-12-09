@@ -54,15 +54,19 @@ button.bib { position: absolute; z-index: 1; right: 7vw; top: clamp(290px, 27vw,
 .thing:active { transform: scale(.95); }
 .pineapple { width: min(116px, 100%); } .chili { width: min(98px, 100%); }
 .burger { width: min(146px, 100%); } .beaver { width: min(140px, 100%); }
-.lamp { position: relative; z-index: 3; width: clamp(200px, 27vw, 280px); margin-bottom: 14px; }
-.lampbody { filter: brightness(.2) saturate(.8); transition: filter .2s .2s; }
-.shade { fill: #f4b93f; } .pleats { stroke: #dd9a2a; }
-.bead { fill: var(--butter); }
-.lit .lampbody { filter: none; } .lit .shade { fill: #ffe88f; } .lit .pleats { stroke: #ffd45e; }
-.cord { transition: transform .12s; }
-.cord.pulled { transform: translateY(22px); }
-.room:not(.lit) .bead { animation: hint 2.4s ease-in-out infinite; }
-@keyframes hint { 50% { fill: #fff8db; transform: translateY(5px); } }
+.lamp { position: relative; z-index: 3; width: clamp(190px, 20vw, 232px); margin-bottom: 8px; }
+.lamp svg { overflow: visible; }
+.lamp .body { filter: brightness(.45); transition: filter .15s; }
+.top { transform: translateY(86px); transition: transform .3s cubic-bezier(.3, 1.5, .6, 1); }
+.handle { stroke: var(--butter); transition: stroke .3s; }
+.glass { fill: #55556a; } .leds { fill: #77778c; }
+.lit .top { transform: none; }
+.lit .lamp .body { filter: none; }
+.lit .handle { stroke: #d5d7e2; }
+.lit .glass { fill: #fff3bf; } .lit .leds { fill: #fff; }
+.lit .lamp { filter: drop-shadow(0 0 38px rgb(255 240 180 / .75)); }
+.room:not(.lit) .handle { animation: hint 2.4s ease-in-out infinite; }
+@keyframes hint { 50% { stroke: #fff8db; transform: translateY(-7px); } }
 .room:not(.lit) .desk .thing, .room:not(.lit) .desk::before { filter: brightness(.12) saturate(.7); }
 
 /* Words */
@@ -91,7 +95,7 @@ dialog button { margin-top: 22px; padding: 9px 22px; border-radius: 99px; backgr
   .photo .empty { font-size: .95rem; }
   .desk { grid-template-columns: repeat(4, 1fr); gap: 0 14px; padding: 0 16px 62px; }
   .desk::before { height: 168px; }
-  .lamp { grid-column: 1 / -1; grid-row: 1; width: min(176px, 25svh); margin-bottom: -14px; }
+  .lamp { grid-column: 1 / -1; grid-row: 1; width: min(150px, 21svh); margin-bottom: -10px; }
   button.bib { top: auto; bottom: -40px; right: 14px; width: 92px; }
   .envelope { top: auto; bottom: 330px; left: 14px; width: 100px; }
   .say { font-size: 1.2rem; }

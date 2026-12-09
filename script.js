@@ -42,7 +42,7 @@ function openCard(title, note, src) {
 function updateWords() {
   if (!lit) {
     const who = CONTENT.name ? ", " + CONTENT.name : "";
-    say.textContent = `It’s dark in here${who}.\nPull the cord.`;
+    say.textContent = `It’s dark in here${who}.\nPull the handle.`;
   } else if (found.size < TOTAL) {
     say.textContent = `Tap around. ${found.size} of ${TOTAL + 1} found.`;
   } else {
@@ -59,18 +59,15 @@ function find(key) {
 function aimLight() {
   const r = room.getBoundingClientRect(), l = lamp.getBoundingClientRect();
   room.style.setProperty("--lx", l.left - r.left + l.width / 2 + "px");
-  room.style.setProperty("--ly", l.top - r.top + l.height * 0.3 + "px");
+  room.style.setProperty("--ly", l.top - r.top + l.height * 0.52 + "px");
 }
 
 lamp.onclick = () => {
-  const cord = lamp.querySelector(".cord");
-  cord.classList.add("pulled");
-  setTimeout(() => cord.classList.remove("pulled"), 160);
   lit = !lit;
   aimLight();
   room.classList.toggle("lit", lit);
   lamp.setAttribute("aria-pressed", lit);
-  lamp.setAttribute("aria-label", lit ? "Lamp. Pull the cord to turn it off" : "Lamp. Pull the cord to turn it on");
+  lamp.setAttribute("aria-label", lit ? "Camping lamp. Push it down to turn it off" : "Camping lamp. Pull the handle to turn it on");
   $("wall").inert = !lit;
   document.querySelectorAll(".desk .thing").forEach((el) => (el.inert = !lit));
   $("envelope").hidden = !(lit && found.size === TOTAL);
