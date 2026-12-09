@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c1a40">
+<title>Turn on the light</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M9 4h14l5 14H4z' fill='%23ffd45e'/><path d='M14 18h4v8h5v3H9v-3h5z' fill='%232f7566'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="room" id="room">
+  <h1 class="sr">Turn on the light</h1>
+
+  <section class="wall" id="wall" aria-label="Photos" inert>
+    <div class="line" id="photos"></div>
+    <button class="thing bib" data-joke="sixseven" aria-label="Race bib, number 67">
+      <svg viewBox="0 0 150 120" aria-hidden="true">
+        <path d="M6 10 144 5l2 106L5 115z" fill="#fff"/>
+        <path d="M6 10 144 5l.5 25L6 35z" fill="#e5486d"/>
+        <text x="75" y="96" text-anchor="middle" font-family="Bagel Fat One" font-size="68" fill="#33204f">67</text>
+        <g fill="#8a7ba6"><circle cx="14" cy="18" r="3.5"/><circle cx="136" cy="13" r="3.5"/><circle cx="13" cy="107" r="3.5"/><circle cx="138" cy="103" r="3.5"/></g>
+      </svg>
+    </button>
+  </section>
+
+  <div class="dark" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <section class="desk" aria-label="Desk">
+    <button class="thing pineapple" data-joke="pineapple" aria-label="Pineapple" inert>
+      <svg viewBox="0 0 120 170" aria-hidden="true">
+        <g fill="#4f9a5d" stroke="#2f6f4b" stroke-width="3" stroke-linejoin="round">
+          <path d="M60 62C30 55 18 36 18 22c18 2 32 14 42 40z"/><path d="M60 62c30-7 42-26 42-40-18 2-32 14-42 40z"/>
+          <path d="M60 64C42 42 44 18 60 4c16 14 18 38 0 60z"/>
+        </g>
+        <rect x="16" y="56" width="88" height="108" rx="42" fill="#ffc93c"/>
+        <g stroke="#e79a1c" stroke-width="4" stroke-linecap="round" fill="none">
+          <path d="m30 78 8 7 8-7M52 70l8 7 8-7M74 78l8 7 8-7M26 138l8 7 8-7M78 138l8 7 8-7M52 146l8 7 8-7"/>
+        </g>
+        <g fill="#33204f"><circle cx="43" cy="108" r="5.5"/><circle cx="77" cy="108" r="5.5"/></g>
+        <path d="M53 114c3 7 11 7 14 0" fill="none" stroke="#33204f" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#ff8f7a"><ellipse cx="33" cy="120" rx="7" ry="4.5"/><ellipse cx="87" cy="120" rx="7" ry="4.5"/></g>
+      </svg>
+    </button>
+
+    <button class="thing chili" data-joke="chili" aria-label="Jar of chili oil" inert>
+      <svg viewBox="0 0 110 170" aria-hidden="true">
+        <path d="M20 34h70v12c10 8 12 16 12 26v76c0 10-6 16-16 16H24c-10 0-16-6-16-16V72c0-10 2-18 12-26z" fill="#6d1620"/>
+        <path d="M20 46h70c8 6 11 12 12 20H8c1-8 4-14 12-20z" fill="#e8842c"/>
+        <g fill="#c9362b"><circle cx="28" cy="146" r="5"/><circle cx="50" cy="152" r="4"/><circle cx="74" cy="147" r="6"/><circle cx="90" cy="153" r="3"/></g>
+        <g fill="#f0b245"><circle cx="38" cy="154" r="3"/><circle cx="62" cy="145" r="3"/><circle cx="86" cy="143" r="3"/></g>
+        <rect x="8" y="76" width="94" height="58" fill="#ffd45e"/>
+        <path d="M34 112c18 8 36 0 44-20-2 28-28 38-44 20z" fill="#d42f3a"/><path d="M77 93c-1-6 2-9 7-9" fill="none" stroke="#2f7566" stroke-width="5" stroke-linecap="round"/>
+        <rect x="14" y="12" width="82" height="26" rx="6" fill="#d42f3a"/><path d="M24 17v16M37 17v16M50 17v16M63 17v16M76 17v16M88 17v16" stroke="#a81f2c" stroke-width="3"/>
+      </svg>
+    </button>
+
+    <button class="lamp" id="lamp" aria-pressed="false" aria-label="Lamp. Pull the cord to turn it on">
+      <svg viewBox="0 0 280 380" aria-hidden="true">
+        <g class="lampbody">
+          <path d="M133 170h14v40h-14z" fill="#b98a3a"/>
+          <path d="M140 200c34 0 52 26 52 60 0 36-22 62-30 78h-44c-8-16-30-42-30-78 0-34 18-60 52-60z" fill="#2f7566"/>
+          <path d="M108 232c-8 12-9 34-2 50" fill="none" stroke="#7fc0a8" stroke-width="8" stroke-linecap="round"/>
+          <rect x="92" y="336" width="96" height="26" rx="9" fill="#b98a3a"/>
+          <path class="shade" d="M88 18h104l70 142q-15 24-30.500 0-15 24-30.500 0-15 24-30.500 0-15 24-30.500 0-15 24-30.500 0-15 24-30.500 0-15 24-30.500 0-15 24-31 0z"/>
+          <path class="pleats" d="M101 18 48.500 160M114 18 79 160M127 18l-17.500 142M140 18v142M153 18l17.500 142M166 18l35 142M179 18l52.500 142" fill="none" stroke-width="3"/>
+        </g>
+        <g class="cord"><path d="M212 160v84" stroke="#f7e3a1" stroke-width="3"/><circle class="bead" cx="212" cy="254" r="11"/></g>
+      </svg>
+    </button>
+
+    <button class="thing burger" data-joke="burger" aria-label="Burger" inert>
+      <svg viewBox="0 0 150 120" aria-hidden="true">
+        <path d="M12 56C12 22 42 8 75 8s63 14 63 48z" fill="#e79a3f"/>
+        <g fill="#fff0c2"><ellipse cx="50" cy="30" rx="5" ry="3" transform="rotate(-25 50 30)"/><ellipse cx="76" cy="22" rx="5" ry="3"/><ellipse cx="102" cy="32" rx="5" ry="3" transform="rotate(25 102 32)"/><ellipse cx="64" cy="43" rx="5" ry="3"/><ellipse cx="90" cy="44" rx="5" ry="3"/></g>
+        <path d="M6 58q11.500 18 23 4 11.500 16 23 2 11.500 16 23 2 11.500 14 23-2 11.500 14 23-2 11.500 14 23-4z" fill="#7cb64d"/>
+        <rect x="14" y="66" width="122" height="9" fill="#e2453f"/>
+        <rect x="10" y="74" width="130" height="18" rx="9" fill="#6a3426"/>
+        <path d="M16 74h118l-22 16-16-10-20 14-20-14z" fill="#ffc93c"/>
+        <path d="M14 92h122c0 14-8 22-20 22H34c-12 0-20-8-20-22z" fill="#e79a3f"/>
+      </svg>
+    </button>
+
+    <button class="thing beaver" data-joke="beaver" aria-label="Beaver" inert>
+      <svg viewBox="0 0 150 170" aria-hidden="true">
+        <ellipse cx="122" cy="132" rx="20" ry="32" transform="rotate(28 122 132)" fill="#5a3428"/>
+        <path d="m112 118 22 24M106 132l22 20M124 110l12 18" stroke="#3f231b" stroke-width="3"/>
+        <ellipse cx="68" cy="126" rx="44" ry="40" fill="#8a543a"/><ellipse cx="68" cy="132" rx="28" ry="29" fill="#d9a878"/>
+        <circle cx="34" cy="30" r="13" fill="#8a543a"/><circle cx="102" cy="30" r="13" fill="#8a543a"/><circle cx="34" cy="30" r="6" fill="#d9a878"/><circle cx="102" cy="30" r="6" fill="#d9a878"/>
+        <ellipse cx="68" cy="58" rx="46" ry="42" fill="#9a6043"/>
+        <path d="M59 80h18v15q-4.500 4-9 0-4.500 4-9 0z" fill="#fff"/><path d="M68 80v15" stroke="#c9bcd8" stroke-width="2"/>
+        <ellipse cx="54" cy="73" rx="17" ry="12" fill="#d9a878"/><ellipse cx="82" cy="73" rx="17" ry="12" fill="#d9a878"/>
+        <ellipse cx="68" cy="62" rx="10" ry="7" fill="#33204f"/><g fill="#33204f"><circle cx="46" cy="50" r="5"/><circle cx="90" cy="50" r="5"/></g>
+        <path d="M30 108q38 18 76 0l-4 14q-34 14-68 0z" fill="#6d8fd6"/>
+        <ellipse cx="46" cy="164" rx="18" ry="7" fill="#5a3428"/><ellipse cx="90" cy="164" rx="18" ry="7" fill="#5a3428"/>
+      </svg>
+    </button>
+  </section>
+
+  <p class="say" id="say" aria-live="polite"></p>
+  <button class="envelope" id="envelope" hidden aria-label="Open the letter">
+    <svg viewBox="0 0 160 110" aria-hidden="true"><rect width="160" height="110" rx="5" fill="#fff"/><path d="M0 4 80 64 160 4M0 106l58-58M160 106l-58-58" fill="none" stroke="#e3bfd0" stroke-width="3"/><path d="M80 78C60 64 58 46 70 46c6 0 9 4 10 8 1-4 4-8 10-8 12 0 10 18-10 32z" fill="#e5486d"/></svg>
+  </button>
+</main>
+
+<dialog id="card" aria-labelledby="cardTitle">
+  <img id="cardImg" alt="" hidden>
+  <h2 id="cardTitle"></h2>
+  <p id="cardNote"></p>
+  <button id="close">Close</button>
+</dialog>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
