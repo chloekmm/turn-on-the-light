@@ -3,11 +3,11 @@
 @font-face { font-family: Gaegu; font-weight: 700; src: url(fonts/gaegu-latin-700-normal.woff2) format("woff2"); font-display: swap; }
 
 :root {
-  --night: #1c1a40;
-  --ink: #33204f;
-  --wall: #efb6c9;
-  --stripe: #e9a8bf;
-  --cherry: #8d2c45;
+  --night: #0f2340;
+  --ink: #1b3152;
+  --wall: #c3ebdf;
+  --stripe: #aee0d6;
+  --desk: #1d5f70;
   --butter: #ffd45e;
   --lx: 50%;
   --ly: 60%;
@@ -33,7 +33,7 @@ svg { display: block; width: 100%; height: auto; }
 .photo::before { content: ""; position: absolute; z-index: 1; left: calc(50% - 5px); top: -9px; width: 10px; height: 26px; border-radius: 3px; background: #b98a3a; }
 .photo:hover { transform: rotate(0); }
 .photo img, .photo .empty { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; }
-.photo .empty { display: grid; place-items: center; background: #d8d0ee; line-height: 1.1; font-size: 1.05rem; }
+.photo .empty { display: grid; place-items: center; background: #cfe2f1; line-height: 1.1; font-size: 1.05rem; }
 button.bib { position: absolute; z-index: 1; right: 7vw; top: clamp(290px, 27vw, 400px); width: clamp(96px, 11vw, 150px); rotate: 5deg; }
 
 /* Light */
@@ -41,14 +41,14 @@ button.bib { position: absolute; z-index: 1; right: 7vw; top: clamp(290px, 27vw,
 .line { z-index: 1; }
 .dark { z-index: 2; background: var(--night); opacity: .93; transition: opacity .5s; }
 .glow { z-index: 0; opacity: 0; mix-blend-mode: multiply;
-  background: radial-gradient(circle at var(--lx) var(--ly), #fff6cf 0, #ffe6a8 16vmax, #f3b7b5 38vmax, #a878b4 78vmax); }
+  background: radial-gradient(circle at var(--lx) var(--ly), #fffbe0 0, #fbf6c4 15vmax, #c4ebdd 36vmax, #6fa8d2 80vmax); }
 .lit .dark { opacity: 0; animation: flicker .55s linear; }
 .lit .glow { opacity: 1; }
 @keyframes flicker { 0% { opacity: .93 } 12% { opacity: .15 } 22% { opacity: .9 } 48% { opacity: .85 } 56% { opacity: .05 } 70% { opacity: .4 } 100% { opacity: 0 } }
 
 /* Desk */
 .desk { position: relative; display: grid; grid-template-columns: 1.1fr 1.05fr minmax(230px, 1.4fr) 1.1fr 1.8fr; align-items: end; justify-items: center; gap: 2vw; width: min(1120px, 100%); margin: 0 auto; padding: 0 24px 64px; }
-.desk::before { content: ""; position: absolute; bottom: 0; left: -100vw; right: -100vw; height: 118px; background: linear-gradient(#a93c58 0 12px, var(--cherry) 12px); }
+.desk::before { content: ""; position: absolute; bottom: 0; left: -100vw; right: -100vw; height: 118px; background: linear-gradient(#2f8797 0 12px, var(--desk) 12px); }
 .thing { position: relative; transition: transform .2s cubic-bezier(.3, 1.6, .6, 1); }
 .thing:hover { transform: translateY(-8px); }
 .thing:active { transform: scale(.95); }
@@ -81,13 +81,13 @@ button.bib { position: absolute; z-index: 1; right: 7vw; top: clamp(290px, 27vw,
 
 /* Cards */
 dialog { width: min(440px, calc(100vw - 32px)); max-height: calc(100svh - 32px); overflow: auto; margin: auto; padding: 30px; border: 0; border-radius: 4px; background: #fff; color: var(--ink); }
-dialog::backdrop { background: rgb(28 26 64 / .72); }
+dialog::backdrop { background: rgb(15 35 64 / .74); }
 dialog[open] { animation: lift .25s ease-out; }
 @keyframes lift { from { transform: translateY(24px) rotate(-2deg); } }
 dialog img { width: 100%; max-height: 58svh; object-fit: contain; margin-bottom: 18px; }
 dialog h2 { font: 400 2rem/1.1 "Bagel Fat One", sans-serif; margin-bottom: 12px; }
 dialog p { white-space: pre-line; font-size: 1.45rem; }
-dialog button { margin-top: 22px; padding: 9px 22px; border-radius: 99px; background: var(--cherry); color: #fff; }
+dialog button { margin-top: 22px; padding: 9px 22px; border-radius: 99px; background: var(--desk); color: #fff; }
 .sixseven { animation: seesaw .5s ease-in-out 3; }
 @keyframes seesaw { 25% { transform: rotate(2.5deg) } 75% { transform: rotate(-2.5deg) } }
 
