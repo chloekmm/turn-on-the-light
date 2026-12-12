@@ -8,11 +8,13 @@ const CONTENT = {
   // Put pictures in the photos folder, then match the file names here.
   // Delete any lines you don't need. Four to six photos look best.
   photos: [
-    { file: "1.jpg", caption: "Caption for photo 1" },
-    { file: "2.jpg", caption: "Caption for photo 2" },
-    { file: "3.jpg", caption: "Caption for photo 3" },
-    { file: "4.jpg", caption: "Caption for photo 4" },
-    { file: "5.jpg", caption: "Caption for photo 5" },
+    { file: "1.jpg", caption: "" },
+    { file: "2.jpg", caption: "" },
+    { file: "3.jpg", caption: "" },
+    { file: "4.jpg", caption: "" },
+    { file: "5.jpg", caption: "" },
+    { file: "6.jpg", caption: "" },
+    { file: "7.jpg", caption: "" },
   ],
 
   // The notes that open when she taps each thing in the room.

@@ -27,9 +27,9 @@ svg { display: block; width: 100%; height: auto; }
 
 /* Wall */
 .wall { position: relative; padding: 36px 4vw 0; }
-.line { position: relative; display: flex; justify-content: center; gap: clamp(10px, 2.4vw, 36px); }
+.line { position: relative; display: flex; justify-content: center; gap: clamp(8px, 1.6vw, 26px); }
 .line::before { content: ""; position: absolute; left: -10vw; right: -10vw; top: 7px; height: 3px; background: var(--ink); }
-.photo { position: relative; width: clamp(90px, 13vw, 180px); margin-top: 4px; padding: 7px 7px 26px; background: #fff; transform: rotate(var(--tilt)); transform-origin: 50% 0; transition: transform .25s; }
+.photo { position: relative; width: clamp(80px, 10.5vw, 150px); flex-shrink: 0; margin-top: 4px; padding: 7px 7px 26px; background: #fff; transform: rotate(var(--tilt)); transform-origin: 50% 0; transition: transform .25s; }
 .photo::before { content: ""; position: absolute; z-index: 1; left: calc(50% - 5px); top: -9px; width: 10px; height: 26px; border-radius: 3px; background: #b98a3a; }
 .photo:hover { transform: rotate(0); }
 .photo img, .photo .empty { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; }
@@ -94,7 +94,7 @@ dialog button { margin-top: 22px; padding: 9px 22px; border-radius: 99px; backgr
 @media (max-width: 700px) {
   .wall { padding: 28px 12px 0; }
   .line { gap: 10px; flex-wrap: wrap; row-gap: 16px; }
-  .photo { width: calc((100% - 20px) / 3); max-width: 120px; padding: 5px 5px 16px; }
+  .photo { width: calc((100% - 30px) / 4); max-width: 110px; padding: 5px 5px 16px; }
   .photo .empty { font-size: .95rem; }
   .desk { grid-template-columns: .85fr .75fr 1.05fr 1.9fr; gap: 0 12px; padding: 0 16px 62px; }
   .desk::before { height: 168px; }

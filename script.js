@@ -9,7 +9,7 @@ CONTENT.photos.forEach((photo, i) => {
   const button = document.createElement("button");
   button.className = "photo";
   button.style.setProperty("--tilt", [-4, 3, -2, 5, -3, 2][i % 6] + "deg");
-  button.setAttribute("aria-label", "Photo: " + photo.caption);
+  button.setAttribute("aria-label", photo.caption ? "Photo: " + photo.caption : "Photo " + (i + 1));
   const src = "photos/" + photo.file;
   const img = new Image();
   img.alt = "";
