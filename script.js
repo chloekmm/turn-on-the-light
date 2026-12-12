@@ -46,7 +46,7 @@ function updateWords() {
   } else if (found.size < TOTAL) {
     say.textContent = `Tap around. ${found.size} of ${TOTAL + 1} found.`;
   } else {
-    say.textContent = "6 down. 7 is the letter.";
+    say.textContent = `${TOTAL} down. ${TOTAL + 1} is the letter.`;
   }
 }
 
@@ -90,7 +90,7 @@ document.querySelectorAll("[data-joke]").forEach((el) => {
 $("envelope").onclick = () => {
   const { title, body, signoff } = CONTENT.letter;
   openCard(title, body + "\n\n" + signoff);
-  say.textContent = "7 of 7.";
+  say.textContent = `${TOTAL + 1} of ${TOTAL + 1}.`;
 };
 
 $("close").onclick = () => card.close();

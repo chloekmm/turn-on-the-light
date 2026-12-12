@@ -29,26 +29,22 @@ const CONTENT = {
     },
     sixseven: {
       title: "67",
-      note: "Six seven.\nThat's it. That's the note.",
+      note: "SIX SEVEN HUSS HUSS HUSS",
     },
     chili: {
       title: "Lao Gan Ma",
-      note: "Goes on rice, noodles, eggs, and everything else.",
-    },
-    burger: {
-      title: "In-N-Out",
-      note: "The correct answer to “where should we eat?”",
+      note: "The only thing besides a Sophie Zeng I need to survive FOP",
     },
     records: {
       title: "Now playing",
-      note: "Wave to Earth, then Laufey.\nNo skips.",
+      note: "In memory of all the concerts we’ve been to together, and to many more!!",
     },
   },
 
-  // The last thing she opens, after finding all six.
+  // The last thing she opens, after finding everything else.
   letter: {
-    title: "You found everything",
-    body: "Write your letter here.\n\nTell her about a favorite memory, or just say thank you for being your friend.",
-    signoff: "Love, Chloe",
+      title: "SOPHIE!",
+      body: "I am so grateful for our friendship, and I am so glad I met you on FOP! I’m so happy that we still get to enjoy good food together and happy that fate put us in Currier together – where we will make so many more memories next year!!",
+      signoff: "-love, chloe!! <3",
   },
 };

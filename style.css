@@ -47,13 +47,13 @@ button.bib { position: absolute; z-index: 1; right: 7vw; top: clamp(290px, 27vw,
 @keyframes flicker { 0% { opacity: .93 } 12% { opacity: .15 } 22% { opacity: .9 } 48% { opacity: .85 } 56% { opacity: .05 } 70% { opacity: .4 } 100% { opacity: 0 } }
 
 /* Desk */
-.desk { position: relative; display: grid; grid-template-columns: 1.1fr 1.05fr minmax(230px, 1.4fr) 1.1fr 1.8fr; align-items: end; justify-items: center; gap: 2vw; width: min(1120px, 100%); margin: 0 auto; padding: 0 24px 64px; }
+.desk { position: relative; display: grid; grid-template-columns: 1fr 1fr minmax(230px, 1.4fr) 1.9fr; align-items: end; justify-items: center; gap: 2vw; width: min(1120px, 100%); margin: 0 auto; padding: 0 24px 64px; }
 .desk::before { content: ""; position: absolute; bottom: 0; left: -100vw; right: -100vw; height: 118px; background: linear-gradient(#2f8797 0 12px, var(--desk) 12px); }
 .thing { position: relative; transition: transform .2s cubic-bezier(.3, 1.6, .6, 1); }
 .thing:hover { transform: translateY(-8px); }
 .thing:active { transform: scale(.95); }
 .pineapple { width: min(116px, 100%); } .chili { width: min(98px, 100%); }
-.burger { width: min(146px, 100%); } .records { width: min(260px, 100%); }
+.records { width: min(260px, 100%); }
 .disc { animation: spin 2.4s linear infinite paused; }
 .playing .disc { animation-play-state: running; }
 @keyframes spin { to { transform: rotate(360deg); } }
@@ -96,7 +96,7 @@ dialog button { margin-top: 22px; padding: 9px 22px; border-radius: 99px; backgr
   .line { gap: 10px; flex-wrap: wrap; row-gap: 16px; }
   .photo { width: calc((100% - 30px) / 4); max-width: 110px; padding: 5px 5px 16px; }
   .photo .empty { font-size: .95rem; }
-  .desk { grid-template-columns: .85fr .75fr 1.05fr 1.9fr; gap: 0 12px; padding: 0 16px 62px; }
+  .desk { grid-template-columns: 1fr 1fr 2fr; gap: 0 12px; padding: 0 16px 62px; }
   .desk::before { height: 168px; }
   .lamp { grid-column: 1 / -1; grid-row: 1; width: min(150px, 21svh); margin-bottom: -10px; }
   button.bib { top: auto; bottom: -40px; right: 14px; width: 92px; }
